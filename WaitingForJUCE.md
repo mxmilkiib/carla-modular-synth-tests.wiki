@@ -1,3 +1,5 @@
-For when JUCE supports LV2 as a target;
+A list of apps that probably won't have an LV2 target until JUCE officially supports building LV2 plugins;
+
 * https://git.iem.at/audioplugins/IEMPluginSuite
 * https://github.com/FigBug/VirtualAnalog
+*
