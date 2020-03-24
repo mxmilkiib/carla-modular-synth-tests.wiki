@@ -3,3 +3,11 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://git.iem.at/audioplugins/IEMPluginSuite
 * https://github.com/FigBug/VirtualAnalog
 * https://github.com/tomto66/Topiary-Beatz
+* https://github.com/danielrothmann/Roth-AIR - multiband processing
+* https://github.com/fedden/juceSynths
+* https://github.com/theaudioprogrammer/juceSynthFramework
+* https://github.com/juandagilc/Audio-Effects
+* https://github.com/christophhart/HISE/issues/75 - sample based instruments
+* https://github.com/getdunne/VanillaJuce
+* https://github.com/buosseph/JuceEqualizer
+* https://github.com/p-i-/Piano
