@@ -11,3 +11,6 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://github.com/getdunne/VanillaJuce
 * https://github.com/buosseph/JuceEqualizer
 * https://github.com/p-i-/Piano
+* https://github.com/jatinchowdhury18/MasterEars
+* https://github.com/jatinchowdhury18/NewMixer
+* https://github.com/jatinchowdhury18/CrossroadsEffects
