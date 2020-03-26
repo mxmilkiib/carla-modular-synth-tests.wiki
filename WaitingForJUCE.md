@@ -14,3 +14,8 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://github.com/jatinchowdhury18/MasterEars
 * https://github.com/jatinchowdhury18/NewMixer
 * https://github.com/jatinchowdhury18/CrossroadsEffects
+* https://github.com/jatinchowdhury18/Bad-Circuit-Modelling
+* https://github.com/jatinchowdhury18/WaveDigitalFilters
+* https://github.com/jatinchowdhury18/AnalogTapeModel
+* https://github.com/jatinchowdhury18/CHOW
+* https://github.com/jatinchowdhury18/ChowdhuryFilter
