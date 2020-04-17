@@ -20,4 +20,5 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://github.com/jatinchowdhury18/CHOW
 * https://github.com/jatinchowdhury18/ChowdhuryFilter
 * https://github.com/jatinchowdhury18/ShiftyLoop
-* https://github.com/jatinchowdhury18/modal-waterbottles	
+* https://github.com/jatinchowdhury18/modal-waterbottles
+* https://github.com/webprofusion/OpenAudio
