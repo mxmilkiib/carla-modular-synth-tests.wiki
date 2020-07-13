@@ -22,3 +22,5 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://github.com/webprofusion/OpenAudio
 * https://github.com/sbadon122/ATLAS-06-Synthesizer	
 * https://github.com/chikashimiyama/WaveSetWizard
+* https://github.com/AustrianAudio/AmbiCreator
+* https://github.com/AustrianAudio/PolarDesigner
