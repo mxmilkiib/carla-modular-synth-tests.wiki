@@ -14,7 +14,6 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://github.com/jatinchowdhury18/MasterEars
 * https://github.com/jatinchowdhury18/NewMixer
 * https://github.com/jatinchowdhury18/Bad-Circuit-Modelling
-* https://github.com/jatinchowdhury18/AnalogTapeModel
 * https://github.com/jatinchowdhury18/CHOW
 * https://github.com/jatinchowdhury18/ShiftyLoop
 * https://github.com/jatinchowdhury18/modal-waterbottles
@@ -24,3 +23,4 @@ A list of apps that probably won't have an LV2 target until JUCE officially supp
 * https://github.com/chikashimiyama/WaveSetWizard
 * https://github.com/AustrianAudio/AmbiCreator
 * https://github.com/AustrianAudio/PolarDesigner
+* https://github.com/ffont/FreesoundSimpleSampler
